@@ -7,4 +7,4 @@ Implementation of Computer Languages - II](http://people.cs.uchicago.edu/~blume/
 
 ## Some notes about the compiler
 
-- How to test out the lambda interpreter
+- [How to test out the lambda interpreter](How-to-test-out-the-lambda-interpreter)

@@ -33,12 +33,15 @@ fun stub _ = raise Fail "This is a stub";
 
 *)
 
+
+(* 1 + 12 *)
 val program : L.exp = L.ARITH (Oper.PLUS, intv 1, intv 12);
 
 Inter.eval stub program; (* val it = INTv 13 : LambdaInterpreter.value *)
 
 (* more complex one *)
 
+(* let fun id arg = arg in id 2 end *)
 val (fname,arg1) = (LVar.new "id", LVar.new "arg");
 
 val fid = (fname : L.lvar ,[arg1] : L.lvar list ,varv arg1,false);
